@@ -2,6 +2,7 @@
 
 - 👀 Hi there, I'm Alex 👋
 - 🏖️ I built [npmrunner.com](https://npmrunner.com)
+- 🚀 Creator of [contains-emoji](https://www.npmjs.com/package/contains-emoji), an open-source NPM package used by <strong>200+</strong> GitHub repositories.
 - 👨‍💻 I build and break computer applications, edit [@PCGamingWiki](https://www.pcgamingwiki.com/w/index.php?title=Special:Contributions/Tuty4amxx&offset=&limit=500&target=Tuty4amxx) and play videogames.  
   <img alt="OK" width="20px" height="20px" src="https://emoji.gg/assets/emoji/9109_Sad_Cat_Thumbs_Up.png">
 - 🌱 I’m currently trying to learn everything I can 🤣  
